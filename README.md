@@ -139,7 +139,7 @@ The above project (Ubuntu Server LEMP environment) has been tested/hosted on [Ar
 
 ## License
 
-GNU General Public License v3.0
+GNU General Public License v3.0 - See the [LICENSE](https://github.com/ncklinux/vagrant-ubuntu64/blob/main/LICENSE) file in this project for details.
 
 ## Powered by
 
